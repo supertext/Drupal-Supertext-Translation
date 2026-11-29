@@ -97,6 +97,7 @@ harmless, the entrypoint created it already.
 
 ## Code quality and security checks
 
+- **Security scan** workflow (`.github/workflows/security-scan.yml`; on code changes, pull requests, weekly on Monday and by hand): [Semgrep](https://semgrep.dev) (`p/default`, `p/php`, `p/secrets`, `p/owasp-top-ten`, `p/github-actions`, `p/dockerfile`) fails on any finding. Accepted findings carry a `nosemgrep: <rule> -- <reason>` comment on the line before; the bundled Supertext SDK and Plugin Health copies are excluded (they are scanned in their own repos). Locally: `pipx install semgrep==1.187.0`, then the `semgrep scan` command from the workflow in the repo root.
 - `.github/workflows/checks.yml`: actionlint and zizmor on every push and PR, dependency
   review on PRs.
 - `.github/workflows/links.yml`: lychee checks the Markdown links weekly and when docs

@@ -44,4 +44,5 @@ RUN echo ok > web/healthz \
 
 ENV PORT=8080 PATH=/opt/drupal/vendor/bin:$PATH
 EXPOSE 8080
+# nosemgrep: missing-user -- demo image: Apache starts as root to bind the port and runs PHP as www-data
 CMD ["demo-entrypoint"]
