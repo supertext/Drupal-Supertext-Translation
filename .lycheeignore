@@ -1,0 +1,3 @@
+# Local URLs from the developer guide (only reachable on a developer machine)
+^https?://localhost
+^https?://127\.0\.0\.1

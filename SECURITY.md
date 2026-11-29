@@ -13,6 +13,6 @@ Please include what you found, the steps to reproduce it, the affected version a
 
 This repository holds the Drupal **demo site** only; fixes go into `main`. Problems in the
 Supertext AI translator module itself (`tmgmt_supertext_ai`) are handled through
-[drupal.org's security process](https://www.drupal.org/drupal-security-team/security-team-procedures/reporting-a-security-issue), or the contacts above.
+[drupal.org's security process](https://www.drupal.org/security-team/report-issue), or the contacts above.
 
 This policy covers the code in this repository. For the Supertext service itself (supertext.com, the Supertext API), use the same contacts.
